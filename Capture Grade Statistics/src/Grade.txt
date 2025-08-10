@@ -1,0 +1,51 @@
+Pseudocode For Capturing Grade Statistics
+
+Start of program
+main
+Scanner in for input
+
+intialize variables
+int numGrades = 10; // 10 possible grades
+double total = 0.0; // Used for runnning total and calculating average
+max = smallest float value // Doing this allows users value to be set
+min = largest float value  // Doing this allows users value to be set
+
+// for-loop to get users input for 10 different grades
+for i from 1 to numGrades
+	print "Enter grade i: "
+	
+	if input is valid double then scan grade
+		
+		if grade is less than 0 or greater than 100 then
+			Print "Please enter a grade between 0 and 100."
+			discard
+			decrement i to retry the same grade
+		end if
+		
+		// Loop goes here when input is valid
+		add grade to total
+		
+		if grade > max then
+			set max to grade
+		end if
+		
+		if grade < min then
+			set min to grade
+		end if
+	
+	else
+		// this is for if something like a letter is entered
+		print "Invalid. Enter a number."
+		decrement i to retry the same grade
+	end if
+end for loop
+
+calculate average = total / numGrades
+
+print "Results: "
+print "Average: " + average
+print "Maximum: " + max
+print "Minimim: " + min
+
+close scanner
+end of program
